@@ -3,7 +3,7 @@
 %global gh_user charmbracelet
 
 Name:           glow
-Version:        3.0.0
+Version:        3.1.0
 Release:        1%{?dist}
 Summary:        Render markdown on the CLI, with pizzazz!
 Group:          Applications/System
@@ -34,6 +34,9 @@ install -Dm0755 %{_builddir}/bin/%{name} %{buildroot}%{_bindir}/%{name}
 %{_bindir}/%{name}
 
 %changelog
+* Tue Dec 1 2026 Jamie Curnow <jc@jc21.com> 3.1.0-1
+- https://github.com/charmbracelet/glow/releases/tag/v3.1.0
+
 * Wed Aug 12 2026 Jamie Curnow <jc@jc21.com> 3.0.0-1
 - https://github.com/charmbracelet/glow/releases/tag/v3.0.0
 
